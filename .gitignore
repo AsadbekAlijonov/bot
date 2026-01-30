@@ -1,0 +1,29 @@
+# Binaries (Dastur ishga tushirilganda hosil bo'ladigan fayllar)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Beego-ga xos bo'lgan binary fayl (loyiha nomi bilan bir xil bo'ladi)
+# Agar loyihangiz nomi "my-beego-app" bo'lsa:
+conf
+conf/*
+ Token: "8552225191:AAHtJEjxRzWq35OHr3JTRfYPKvFFgBF_-9o",
+
+# Test binary-lari
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Bee tool orqali yaratilgan vaqtinchalik fayllar
+/lastupdate.tmp
+
+# Bog'liqliklar (Dependencies)
+vendor/
+
+# IDE va OS fayllari
+.idea/
+.vscode/
+.DS_Store
